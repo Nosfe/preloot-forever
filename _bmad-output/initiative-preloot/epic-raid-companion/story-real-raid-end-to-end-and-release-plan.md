@@ -12,13 +12,13 @@ context: []
 
 ## Intent
 
-The owner runs the whole loop once in game: workbook snapshot, companion in Gargul, awards with treatments, Gargul Custom export, End raid import. The raid's export becomes 4.9's fixture, and the release is tagged `v2.0.0`. Forever is not out yet, so TBC Anniversary counts for the run (TOC has `Interface-BCC: 20506`); a short Forever load check follows at launch.
+The owner runs the whole loop once in game: workbook snapshot, companion in Gargul, awards with treatments, Gargul Custom export, End raid import. The raid's export becomes 4.9's fixture, and the release is tagged `v2.0.0`. Forever is out (2026-12) and TBC Anniversary is dropped (owner, 2026-12-11): the run is on Forever with Gargul v8.1.6, the TOC keeps only `Interface`/`Interface-Camelot: 16001`, and the workbook keeps only Forever as Version Wowhead (no TBC T4-T6 token table).
 
 ## Owner checklist (in game, one session)
 
 **Préparation**
 1. Copier le dossier `Gargul_Preloot/Gargul_Preloot` dans `Interface/AddOns` (remplace l'ancienne 1.1.0).
-2. Classeur : Configuration > Rafraîchir le classeur (convertit NORMAL en ALT et les anciens emplacements d'arme en Arme / Main gauche) ; Roster rempli ; Config *Version Wowhead* = `TBC` et *Serveur WCL* renseigné ; Configuration > Afficher le format d'export Gargul, coller la ligne dans Gargul (Export loot > Custom, décocher offspec et disenchanted).
+2. Classeur : Configuration > Rafraîchir le classeur (convertit NORMAL en ALT et les anciens emplacements d'arme en Arme / Main gauche)  ; Roster rempli, chaque nom écrit comme Gargul sur Forever, prénom et nom (`Cline Gloomhaunt`) ; Config *Version Wowhead* = `Forever` (seule valeur, vide = Forever) et *Serveur WCL* renseigné ; Configuration > Afficher le format d'export Gargul, coller la ligne dans Gargul (Export loot > Custom, décocher offspec et disenchanted).
 
 **Chargement (5.1)**
 3. L'addon apparaît et se charge avec Gargul, sans « périmé ». Une ligne `[Preloot]` résume les fonctions installées.
@@ -26,7 +26,7 @@ The owner runs the whole loop once in game: workbook snapshot, companion in Garg
 5. Un snapshot modifié (un caractère changé) est refusé.
 
 **Rolls et attributions (5.2, 5.5, 5.6)**
-6. Un roll : colonnes Preloot après les 10 colonnes Gargul ; Ratio BiS identique au Roster.
+6. Un roll : colonnes Preloot après les 12 colonnes Gargul (Votes inclus depuis 8.1) ; Ratio BiS identique au Roster.
 7. Objet avec Statut IMPACT pour certaines spés : Impact affiché pour ces rollers seulement, vide pour les tanks.
 8. Attribuer : la fenêtre de traitement s'ouvre, préremplie depuis le Statut ; choisir IMPACT/BIS/CLASS_BOUND/ALT ; le type de roll reste enregistré.
 9. Deux attributions de suite : les colonnes se mettent à jour avant le roll suivant ; la ligne de chat apparaît pour BIS et IMPACT seulement.
