@@ -49,6 +49,12 @@ The owner runs the whole loop once in game: workbook snapshot, companion in Garg
 - Check the root README and `Gargul.code-workspace` (dev workspace with the `../Gargul` clone; kept).
 - Tag `v2.0.0` locally, push on request.
 
+## Run log
+
+- Raid 1 (2026-12-10, Forever, 8 loots): no snapshot imported in Gargul (owner's slip on the first raid), so the companion recorded no award: no treatment popup, empty `treatment` on every line; the owner set `raidId` to `1` by hand for Raid > Terminer. Terminer's message not recorded. Saved as `tools/google_apps_script/fixtures/real-raid-1-no-snapshot.txt` (not the 4.9 fixture: hand-edited raidId). Does not meet Verification; the loop must run again from step 4 (Démarrer + snapshot import) on the next raid.
+- Learnt: the snapshot import is required from the first raid; Gargul exports `"rollType":"OS"` with `"os":0` (2 lines). Owner decision (2026-12-11): a roll of type OS is always ALT, whatever `os` says; handled in 4.9.
+- Owner question answered: bench = `B` typed in the raid's Présence row after Terminer; counts as present in Présence palier; WCL import never overwrites it.
+
 ## Verification
 
 - The real export imports in the workbook with raidId and treatment on every captured line; the tag exists.
